@@ -180,7 +180,7 @@ impl Default for ConfigInner {
 
             peer_unconnected_check_delay: Duration::from_secs(15),
             resolve_external_address_delay: Duration::from_secs(25),
-            yggdrasilctl_query_delay: Duration::from_secs(10),
+            yggdrasilctl_query_delay: Duration::from_secs(5),
             connect_as_client_timeout: Duration::from_secs(5),
             peer_getnodeinfo_timeout: Duration::from_secs(10),
             session_cache_invalidation_timeout: Duration::from_secs(3 * 3600), // Chosen arbitrarily
